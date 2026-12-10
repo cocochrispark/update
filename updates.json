@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "cm2win": {
-      "version": "0.1.6",
-      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.6/cm2win.exe",
-      "sha256": "c806a05b2d883dde3319c99cf10d202c52de6b33d1780919afd0b3049a224a24",
-      "size": 20829184,
-      "notes": "codemason 분리, 속도 개선, 스킬 옵션 설치, 자동 업데이트",
-      "published": "2026-12-09"
+      "version": "0.1.7",
+      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.7/cm2win.exe",
+      "sha256": "f7095a0084bf25a7d56ae3a083bdf072432451d7b03b953991ad2906004851d4",
+      "size": 7855104,
+      "notes": "화면 전체를 윈도우 기본 컨트롤로 새로 만듦 — 끊김 없음, 메모리 25MB",
+      "published": "2026-12-10"
     }
   }
 }
