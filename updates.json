@@ -2,11 +2,11 @@
   "schema": 1,
   "apps": {
     "cm2win": {
-      "version": "0.1.7",
-      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.7/cm2win.exe",
-      "sha256": "f7095a0084bf25a7d56ae3a083bdf072432451d7b03b953991ad2906004851d4",
-      "size": 7855104,
-      "notes": "화면 전체를 윈도우 기본 컨트롤로 새로 만듦 — 끊김 없음, 메모리 25MB",
+      "version": "0.1.8",
+      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.8/cm2win.exe",
+      "sha256": "0160767ca46c22cf40de1f4aede6bffaf8972096242c212a3d4fc2e6be5da27e",
+      "size": 7908864,
+      "notes": "Fluent·오피스 스타일 화면 정리, 서버 엔진이 잠깐 꺼져도 다시 시도",
       "published": "2026-12-10"
     }
   }
