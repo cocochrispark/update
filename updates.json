@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "cm2win": {
-      "version": "0.1.8",
-      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.8/cm2win.exe",
-      "sha256": "0160767ca46c22cf40de1f4aede6bffaf8972096242c212a3d4fc2e6be5da27e",
-      "size": 7908864,
-      "notes": "Fluent·오피스 스타일 화면 정리, 서버 엔진이 잠깐 꺼져도 다시 시도",
-      "published": "2026-12-10"
+      "version": "0.1.9",
+      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.9/cm2win.exe",
+      "sha256": "4e47f41ae6adf6e9de8d772894cd55b5fc247cd8531c7aa313cd4ca2e4ff9072",
+      "size": 8009728,
+      "notes": "유료 API(GLM·Claude) 선택, 새 대화 검열 모드 기본 on, 정확성 규칙",
+      "published": "2026-12-11"
     }
   }
 }
