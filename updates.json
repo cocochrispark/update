@@ -2,11 +2,11 @@
   "schema": 1,
   "apps": {
     "cm2win": {
-      "version": "0.1.9",
-      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.9/cm2win.exe",
-      "sha256": "4e47f41ae6adf6e9de8d772894cd55b5fc247cd8531c7aa313cd4ca2e4ff9072",
-      "size": 8009728,
-      "notes": "유료 API(GLM·Claude) 선택, 새 대화 검열 모드 기본 on, 정확성 규칙",
+      "version": "0.1.10",
+      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.10/cm2win.exe",
+      "sha256": "0db1017f07665b38609dff6c129d6e21cc5d9d466ad2230e0770d914cbb93277",
+      "size": 8043520,
+      "notes": "서버 옵션 단순화: 로컬 LLM 은 설정 파일, 외부 LLM 은 API 키만",
       "published": "2026-12-11"
     }
   }
