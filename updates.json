@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "cm2win": {
-      "version": "0.1.11",
-      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.11/cm2win.exe",
-      "sha256": "eb6e6acecc22d114bc1d84babb60546bd1338d35a686d477f0e198b3c07f2545",
-      "size": 7934464,
-      "notes": "Claude Opus 5.5 전용, 캐릭터 16명, 대화 목록 다중 삭제, 이름 cm2win",
-      "published": "2026-12-19"
+      "version": "0.1.12",
+      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.12/cm2win.exe",
+      "sha256": "2405b5dc491a46f8d4c328bc40b62a4711dec46f7361270e979eee89d09e1628",
+      "size": 8001536,
+      "notes": "캐릭터 대화: 매 답장 호감, 관계 전환 장면, 다시 쓰기, 먼저 말 걸기",
+      "published": "2026-12-21"
     }
   }
 }
