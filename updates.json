@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "cm2win": {
-      "version": "0.1.12",
-      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.12/cm2win.exe",
-      "sha256": "2405b5dc491a46f8d4c328bc40b62a4711dec46f7361270e979eee89d09e1628",
-      "size": 8001536,
-      "notes": "캐릭터 대화: 매 답장 호감, 관계 전환 장면, 다시 쓰기, 먼저 말 걸기",
-      "published": "2026-12-21"
+      "version": "0.1.13",
+      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.13/cm2win.exe",
+      "sha256": "433facab14b6a3199703bba6fcb1c28ae640f38e7da771a992f95d17d7ecfed7",
+      "size": 8146944,
+      "notes": "대화 기록 원본 보호, '읽기만' 모드 강화",
+      "published": "2026-12-23"
     }
   }
 }
