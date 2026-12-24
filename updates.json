@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "cm2win": {
-      "version": "0.1.13",
-      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.13/cm2win.exe",
-      "sha256": "433facab14b6a3199703bba6fcb1c28ae640f38e7da771a992f95d17d7ecfed7",
-      "size": 8146944,
-      "notes": "대화 기록 원본 보호, '읽기만' 모드 강화",
-      "published": "2026-12-23"
+      "version": "0.1.15",
+      "url": "https://github.com/cocochrispark/update/releases/download/cm2win-v0.1.15/cm2win.exe",
+      "sha256": "32d177a79564a97f60c98585abf70b8bc49e0ddd28911e988aeed86a2e1a6079",
+      "size": 8430592,
+      "notes": "연애 모드 정리(나이 확인 없음), 허락 없는 실행 막기, API 키 암호화",
+      "published": "2026-12-24"
     }
   }
 }
