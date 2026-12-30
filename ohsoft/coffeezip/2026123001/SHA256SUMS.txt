@@ -1,0 +1,2 @@
+002f909c7d404efddc699b7c5aed00e094ce4fc0d54bc095fdf9306247d336d0  CoffeeZip_v5.0.0.0.exe
+c039f8010d5a015059c275dbf94e40fbe522f1fdea666ccfb2dc32551f95e4e5  CoffeeZip_v5.0.0.0_sign.exe

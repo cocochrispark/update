@@ -1,0 +1,2 @@
+1b82b97e55e993981967d63dd6b29971253e7fea077fb7d625178f257dbe416a  ohsoftLauncher_1.0.exe
+fbb72b1cf5982407a1c416ac13dc21bcbd8d104eb2ae7f53090ca3ad68b59c68  ohsoftLauncher_1.0_sign.exe
